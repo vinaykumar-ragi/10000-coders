@@ -1,0 +1,62 @@
+def pyramid(height):
+    for i in range(1, height+1):
+        print("*" * i)
+height = int(input("enter height: "))
+pyramid(height)
+
+Output:
+enter height: 7
+*
+**
+***
+****
+*****
+******
+*******
+
+
+
+def count pattern(text, pattern):
+    count = 0
+    start = 0
+    while True:
+        pos = text. Find(pattern, start)
+        if pos == -1:
+            break
+        count += 1
+        start = pos + 1
+    return count
+text = input("enter string:")
+pattern = input("enter pattern to find:")
+result = count pattern(text, pattern)
+print(f"'{pattern}' found {result} time(s)")
+
+
+Output:
+enter string: abcabcabc
+enter pattern to find: abc
+'abc' found 3 time(s)
+
+
+
+
+def checkerboard(size):
+    for i in range(size):
+        row = ""
+        for j in range(size):
+            if (i + j) % 2 == 0:
+                row += "x "
+            else:
+                row += "0 "
+        print(row)
+size = int(input("enter size:"))
+checkerboard(size)
+
+
+
+Output:
+enter size: 4
+x 0 x 0 
+0 x 0 x 
+x 0 x 0 
+0 x 0 x
